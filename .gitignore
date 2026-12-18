@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Logs e temporários
+*.log
+*.tmp
+*.temp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Banco local
+data/*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos sensíveis
+credentials.json
+token.json
+client_secret*.json
+google_credentials.json
+gmail_credentials.json
+telegram_token.txt
+secrets.json
+
+# n8n local
+.n8n/
+n8n_data/
+
+# Arquivos gerados
+exports/
+reports/
