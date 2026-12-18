@@ -1,0 +1,13 @@
+{
+  "name": "Sabino Financial Education - Gmail",
+  "description": "Modelo conceitual de integração com FastAPI; requer configuração manual no n8n.",
+  "steps": [
+    "Gmail Trigger detecta novo e-mail",
+    "HTTP Request envia o corpo do e-mail para http://host.docker.internal:8000/ask",
+    "Gmail Send responde automaticamente ao remetente"
+  ],
+  "body_example": {
+    "pergunta": "{{$json.textPlain}}",
+    "canal": "gmail"
+  }
+}
