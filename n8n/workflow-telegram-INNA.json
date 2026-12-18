@@ -1,0 +1,13 @@
+{
+  "name": "Sabino Financial Education - Telegram",
+  "description": "Modelo conceitual de integração com FastAPI; requer configuração manual no n8n.",
+  "steps": [
+    "Telegram Trigger recebe a mensagem",
+    "HTTP Request envia a pergunta para http://host.docker.internal:8000/ask",
+    "Telegram Send Message retorna a resposta ao usuÃ¡rio"
+  ],
+  "body_example": {
+    "pergunta": "{{$json.message.text}}",
+    "canal": "telegram"
+  }
+}
